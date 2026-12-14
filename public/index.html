@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Proximity: A Tangible Orchestra</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Instrument+Sans:wght@400;500&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wood" aria-hidden="true"></div>
+    <main class="container">
+        <header>
+            <div class="brand rise d1">PROXIMITY</div>
+
+            <div id="connection" class="connection rise d2">
+                <span class="status-dot"></span>
+                <span id="connection-text">Connecting</span>
+            </div>
+        </header>
+
+        <section class="composition">
+            <p class="composer rise d3">
+                Wolfgang Amadeus Mozart
+            </p>
+            <h1>
+                <span class="line"><span>Symphony No. 40</span></span>
+            </h1>
+            <p class="subtitle rise d5">
+                G minor, K. 550
+            </p>
+        </section>
+
+        <section class="stage rise d6">
+            <section id="mixer" class="mixer">
+            </section>
+        </section>
+
+        <section class="transport rise d7">
+            <div class="progress-track">
+                <div id="progress"></div>
+            </div>
+
+            <div class="time-display">
+                <span id="current-time">0:00</span>
+                <span id="total-time">0:00</span>
+            </div>
+
+            <div class="controls">
+                <button id="restart" disabled
+                        aria-label="Restart">
+                    ↺
+                </button>
+
+                <button id="play" disabled
+                        aria-label="Play or pause">
+                    ▶
+                </button>
+
+                <button id="stop" disabled
+                        aria-label="Stop">
+                    ■
+                </button>
+            </div>
+
+            <p id="loading-status">
+                Loading orchestral recordings...
+            </p>
+
+        </section>
+
+        <footer class="rise d8">
+            A TANGIBLE ORCHESTRA
+        </footer>
+
+    </main>
+
+    <script src="app.js"></script>
+    <script src="liquid.js"></script>
+
+</body>
+</html>
