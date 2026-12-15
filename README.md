@@ -134,7 +134,7 @@ The [Node.js server](./server.js) uses Express to host the browser interface and
 
 14. The distance readings are calibrated for the dimensions of the provided enclosure. If a different sensor or enclosure is used, the calibration values in the firmware may need to be adjusted.
 
-15. ### Running the Project
+### Running the Project
 
 1. Make sure the Node.js server is running and the ESP32 is powered on.
 2. Open Google Chrome and navigate to `http://localhost:3000`.
