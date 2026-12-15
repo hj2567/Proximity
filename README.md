@@ -4,7 +4,7 @@
 
 ## Project Demo
 
-Project Demo Video here
+https://github.com/user-attachments/assets/ec5b7cef-1501-43e4-9fe9-9bdb8619f0d9
 
 ## Recreation
 
