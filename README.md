@@ -42,12 +42,7 @@ Project Demo Video here
    - End Stop
 4. Connect the ultrasonic sensor to the ESP32 using four female-to-female jumper wires. Follow the pin connections below:
 
-   | Ultrasonic Sensor | ESP32 |
-   | --- | --- |
-   | VCC | 3V |
-   | GND | GND |
-   | TRIG | GPIO 12 |
-   | ECHO | GPIO 13 |
+   <img width="790" height="402" alt="Screenshot 2026-12-14 at 8 40 48 PM" src="https://github.com/user-attachments/assets/61b9fa00-76a1-47c4-abbd-a1e552d4661c" />
 
 5. Insert the ultrasonic sensor into the enclosure, aligning the transmitter and receiver with the two circular openings.
 6. Insert the ESP32 into the friction-fit mounting slot at the top of the enclosure, with the USB-C port facing outward.
